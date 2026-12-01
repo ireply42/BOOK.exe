@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore book details, authors, subjects and editions at BOOK.exe."
+    >
+
+    <title>Book details — BOOK.exe</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="header-brand">
+
+            <a href="index.html" class="brand-link">
+                <h1>BOOK.exe</h1>
+            </a>
+
+            <p>TECH BOOKS, KNOWLEDGE & ETCETERA.</p>
+
+        </div>
+
+
+        <!-- MAIN NAVIGATION -->
+
+        <nav class="main-navigation" aria-label="Main navigation">
+
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="library.html">Library</a>
+                </li>
+
+                <li>
+                    <a href="categories.html">Categories</a>
+                </li>
+
+                <li>
+                    <a href="articles.html">Articles & Zines</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- SEARCH AND FILTERS -->
+
+    <section class="search-toolbar"
+             aria-label="Book search and filters">
+
+        <form id="book-search-form" role="search">
+
+            <label for="book-search">
+                Search by title, author or subject
+            </label>
+
+            <div class="search-controls">
+
+                <input
+                    type="search"
+                    id="book-search"
+                    name="q"
+                    placeholder="Search by title, author or subject..."
+                    autocomplete="on"
+                >
+
+                <button type="submit" aria-label="Search books">
+                    →
+                </button>
+
+            </div>
+
+        </form>
+
+
+        <div class="book-filters">
+
+            <label class="availability-filter">
+
+                <input
+                    type="checkbox"
+                    id="only-available"
+                    name="available"
+                >
+
+                Only available to read
+
+            </label>
+
+
+            <details class="filter-dropdown">
+
+                <summary>Filters</summary>
+
+                <div class="filter-options">
+
+                    <label for="filter-subject">
+                        Subject
+                    </label>
+
+                    <select id="filter-subject" name="subject">
+
+                        <option value="">All subjects</option>
+                        <option value="computer-science">Computer Science</option>
+                        <option value="programming">Programming</option>
+                        <option value="software-engineering">Software Engineering</option>
+                        <option value="mathematics">Mathematics</option>
+
+                    </select>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH STATUS -->
+
+    <p id="search-status" role="status" aria-live="polite"></p>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="book-page">
+
+        <!-- BREADCRUMB -->
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+
+            <ol>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="library.html">Library</a>
+                </li>
+
+                <li aria-current="page">
+                    Book details
+                </li>
+
+            </ol>
+
+        </nav>
+
+
+        <!-- BOOK DETAILS PANEL -->
+
+        <section class="book-detail-panel"
+                 aria-labelledby="book-title">
+
+
+            <!-- BOOK HEADER -->
+
+            <header class="book-detail-header">
+
+                <p class="section-label">
+                    BOOK INFORMATION / DETAILS
+                </p>
+
+                <p id="book-loading-status"
+                   role="status"
+                   aria-live="polite">
+                    Loading book information...
+                </p>
+
+            </header>
+
+
+            <!-- MAIN BOOK INFORMATION -->
+
+            <div class="book-detail-content">
+
+
+                <!-- BOOK COVER -->
+
+                <figure class="book-detail-cover">
+
+                    <div id="book-cover-placeholder"
+                         class="cover-placeholder"
+                         aria-hidden="true">
+
+                        COVER
+
+                    </div>
+
+                    <img
+                        id="book-cover"
+                        src=""
+                        alt=""
+                        hidden
+                    >
+
+                    <figcaption id="book-cover-caption">
+                        Book cover
+                    </figcaption>
+
+                </figure>
+
+
+                <!-- BOOK INFORMATION -->
+
+                <div class="book-detail-information">
+
+                    <p class="book-type">
+                        TECHNICAL BOOK
+                    </p>
+
+                    <h2 id="book-title">
+                        Book title
+                    </h2>
+
+                    <p class="book-author" id="book-authors">
+                        Author name
+                    </p>
+
+
+                    <!-- PUBLICATION INFORMATION -->
+
+                    <dl class="book-metadata">
+
+                        <div>
+                            <dt>First published</dt>
+                            <dd id="book-year">—</dd>
+                        </div>
+
+                        <div>
+                            <dt>Publisher</dt>
+                            <dd id="book-publisher">—</dd>
+                        </div>
+
+                        <div>
+                            <dt>ISBN</dt>
+                            <dd id="book-isbn">—</dd>
+                        </div>
+
+                    </dl>
+
+
+                    <!-- READING AVAILABILITY -->
+
+                    <div class="book-availability"
+                         id="book-availability">
+
+                        <span class="availability-indicator"
+                              aria-hidden="true">
+                        </span>
+
+                        <p id="book-availability-text">
+                            Availability information not provided
+                        </p>
+
+                    </div>
+
+
+                    <!-- EXTERNAL BOOK LINK -->
+
+                    <a
+                        id="book-source-link"
+                        class="book-source-link"
+                        href="https://openlibrary.org/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View on Open Library
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK DESCRIPTION -->
+
+            <section class="book-description-section"
+                     aria-labelledby="description-title">
+
+                <h3 id="description-title">
+                    About this book
+                </h3>
+
+                <p id="book-description">
+                    No description available for this book.
+                </p>
+
+            </section>
+
+
+            <!-- BOOK SUBJECTS -->
+
+            <section class="book-subjects-section"
+                     aria-labelledby="subjects-title">
+
+                <h3 id="subjects-title">
+                    Subjects & Topics
+                </h3>
+
+                <ul id="book-subjects">
+
+                    <li>Computer Science</li>
+                    <li>Programming</li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- ADDITIONAL INFORMATION -->
+
+            <section class="book-editions-section"
+                     aria-labelledby="editions-title">
+
+                <h3 id="editions-title">
+                    Editions & Bibliographic information
+                </h3>
+
+                <p id="book-editions">
+                    Additional edition information will appear here.
+                </p>
+
+            </section>
+
+
+            <!-- RETURN TO LIBRARY -->
+
+            <div class="book-navigation">
+
+                <a href="library.html">
+                    ← Back to library
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>BOOK.exe — Tech books, knowledge & etcetera.</p>
+
+        <a href="about.html">
+            About this project
+        </a>
+
+    </footer>
+
+</body>
+</html>

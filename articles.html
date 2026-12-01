@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A curated directory of computing publications and websites.">
+    <title>Articles &amp; Zines — BOOK.exe</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/editorial.css">
+    <script src="js/editorial.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+
+        <div class="header-brand">
+            <a href="index.html" class="brand-link">
+                <h1>BOOK.exe</h1>
+            </a>
+
+            <p>TECH BOOKS, KNOWLEDGE &amp; ETCETERA.</p>
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="articles.html" aria-current="page">Articles &amp; Zines</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <section class="search-toolbar editorial-search" aria-label="Publication search">
+        <form id="content-search-form" role="search">
+            <label for="content-search">SEARCH THE DIRECTORY</label>
+            <div class="search-controls">
+                <input type="search" id="content-search" placeholder="Search publications, websites or topics...">
+                <button type="submit" aria-label="Search">→</button>
+            </div>
+        </form>
+        <p id="content-search-status" role="status" aria-live="polite"></p>
+    </section>
+    <main class="articles-page editorial-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Articles &amp; Zines</li></ol></nav>
+        <section class="page-introduction">
+            <p class="section-label">EDITORIAL / DIGITAL ARCHIVE</p>
+            <h2>Beyond the books.</h2>
+            <p>A curated collection of magazines, digital archives, independent websites and selected readings from the world of computing.</p>
+        </section>
+        <nav class="editorial-nav" aria-label="Editorial sections">
+            <a href="#magazines-title">Magazines &amp; Zines</a>
+            <a href="#archives-title">Digital Archives</a>
+            <a href="#directory-title">The Web Directory</a>
+            <a href="#technical-articles-title">Selected Articles</a>
+        </nav>
+        <p id="editorial-empty" hidden>No results found. Try another search.</p>
+        <section class="editorial-section" aria-labelledby="magazines-title">
+            <h2 class="editorial-tab" id="magazines-title"><img src="assets/images/icons/papers.png" alt="">Magazines &amp; Zines</h2>
+            <div class="editorial-list">
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/wired.jpg">
+                        <span>WIRED</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://www.wired.com/" target="_blank" rel="noopener noreferrer">WIRED ↗</a></h3>
+                        <p class="editorial-topic">Technology / Digital culture / Society</p>
+                        <p>Technology, science and their relationship with contemporary society.</p>
+                        <small>Mixed access</small>
+                        <p><a href="https://www.wired.com/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/mit.jpg">
+                        <span>MIT Technology Review</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://www.technologyreview.com/" target="_blank" rel="noopener noreferrer">MIT Technology Review ↗</a></h3>
+                        <p class="editorial-topic">Science / Innovation</p>
+                        <p>Emerging technologies and their implications.</p>
+                        <small>Mixed access</small>
+                        <p><a href="https://www.technologyreview.com/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/cacm.jpg">
+                        <span>Communications of the ACM</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">Communications of the ACM ↗</a></h3>
+                        <p class="editorial-topic">Computer Science / Research</p>
+                        <p>Research, perspectives and developments in computing.</p>
+                        <small>Open access</small>
+                        <p><a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/queue.jpg">
+                        <span>ACM Queue</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">ACM Queue ↗</a></h3>
+                        <p class="editorial-topic">Software Engineering / Systems</p>
+                        <p>Technical challenges in software architecture and systems.</p>
+                        <small>Free reading</small>
+                        <p><a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/ieee.jpg">
+                        <span>IEEE Software</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://www.computer.org/csdl/magazine/so" target="_blank" rel="noopener noreferrer">IEEE Software ↗</a></h3>
+                        <p class="editorial-topic">Software Engineering</p>
+                        <p>Software development, quality and engineering practices.</p>
+                        <small>Mixed access</small>
+                        <p><a href="https://www.computer.org/csdl/magazine/so" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/xrds.jpg">
+                        <span>XRDS — Crossroads</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://xrds.acm.org/" target="_blank" rel="noopener noreferrer">XRDS — Crossroads ↗</a></h3>
+                        <p class="editorial-topic">Computing / Education</p>
+                        <p>ACM magazine for computing students.</p>
+                        <small>Access varies</small>
+                        <p><a href="https://xrds.acm.org/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/magazines/quanta.jpg">
+                        <span>Quanta Magazine</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://www.quantamagazine.org/" target="_blank" rel="noopener noreferrer">Quanta Magazine ↗</a></h3>
+                        <p class="editorial-topic">Mathematics / Theory</p>
+                        <p>In-depth science journalism and theoretical computer science.</p>
+                        <small>Free reading</small>
+                        <p><a href="https://www.quantamagazine.org/" target="_blank" rel="noopener noreferrer">Visit publication ↗</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="editorial-section" aria-labelledby="archives-title">
+            <h2 class="editorial-tab" id="archives-title" alt="">Digital Archives</h2>
+            <div class="editorial-archives">
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/archives/datassette.jpg">
+                        <span>Datassette</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://datassette.org/pt-br/revistas/informatica" target="_blank" rel="noopener noreferrer">Datassette ↗</a></h3>
+                        <p class="editorial-topic">Computing history</p>
+                        <p>Historical computing magazines, including Brazilian publications.</p>
+                        <small>Digital archive</small>
+                        <p><a href="https://datassette.org/pt-br/revistas/informatica" target="_blank" rel="noopener noreferrer">Explore archive ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/archives/century-past.jpg">
+                        <span>Century Past</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://centurypast.org/magazine-directory/technology-magazines/" target="_blank" rel="noopener noreferrer">Century Past ↗</a></h3>
+                        <p class="editorial-topic">Technology history</p>
+                        <p>Directory of digitized technology magazines.</p>
+                        <small>Directory</small>
+                        <p><a href="https://centurypast.org/magazine-directory/technology-magazines/" target="_blank" rel="noopener noreferrer">Explore archive ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/archives/internet-archive.jpg">
+                        <span>Internet Archive</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive ↗</a></h3>
+                        <p class="editorial-topic">Digital preservation</p>
+                        <p>Books, magazines, software and historical documents.</p>
+                        <small>Access varies</small>
+                        <p><a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Explore archive ↗</a></p>
+                    </div>
+                </article>
+                <article class="editorial-card publication-card">
+                    <figure class="editorial-cover" data-cover="assets/images/archives/world-radio.jpg">
+                        <span>World Radio History</span>
+                    </figure>
+                    <div class="editorial-copy">
+                        <h3><a href="https://www.worldradiohistory.com/" target="_blank" rel="noopener noreferrer">World Radio History ↗</a></h3>
+                        <p class="editorial-topic">Electronics / Computing</p>
+                        <p>Historical electronics and technology periodicals.</p>
+                        <small>Digital archive</small>
+                        <p><a href="https://www.worldradiohistory.com/" target="_blank" rel="noopener noreferrer">Explore archive ↗</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="editorial-section" aria-labelledby="directory-title">
+            <h2 class="editorial-tab" id="directory-title" alt="">The Web Directory</h2>
+            <div class="editorial-directory">
+                <div class="directory-group">
+                    <h3>Computer Science</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Computer Science"><a href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare ↗</a></li>
+                        <li class="editorial-entry" data-topic="Computer Science"><a href="https://dl.acm.org/" target="_blank" rel="noopener noreferrer">ACM Digital Library ↗</a></li>
+                        <li class="editorial-entry" data-topic="Computer Science"><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">arXiv ↗</a></li>
+                    </ul>
+                </div>
+                <div class="directory-group">
+                    <h3>Software Engineering</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Software Engineering"><a href="https://martinfowler.com/" target="_blank" rel="noopener noreferrer">Martin Fowler ↗</a></li>
+                        <li class="editorial-entry" data-topic="Software Engineering"><a href="https://www.infoq.com/" target="_blank" rel="noopener noreferrer">InfoQ ↗</a></li>
+                        <li class="editorial-entry" data-topic="Software Engineering"><a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">ACM Queue ↗</a></li>
+                    </ul>
+                </div>
+                <div class="directory-group">
+                    <h3>Programming &amp; Systems</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Programming &amp; Systems"><a href="https://dev.java/" target="_blank" rel="noopener noreferrer">Dev.java ↗</a></li>
+                        <li class="editorial-entry" data-topic="Programming &amp; Systems"><a href="https://kernel.org/" target="_blank" rel="noopener noreferrer">Linux Kernel Archives ↗</a></li>
+                        <li class="editorial-entry" data-topic="Programming &amp; Systems"><a href="https://aosabook.org/" target="_blank" rel="noopener noreferrer">The Architecture of Open Source Applications ↗</a></li>
+                    </ul>
+                </div>
+                <div class="directory-group">
+                    <h3>Mathematics &amp; Theory</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Mathematics &amp; Theory"><a href="https://www.quantamagazine.org/" target="_blank" rel="noopener noreferrer">Quanta Magazine ↗</a></li>
+                        <li class="editorial-entry" data-topic="Mathematics &amp; Theory"><a href="https://mathworld.wolfram.com/" target="_blank" rel="noopener noreferrer">MathWorld ↗</a></li>
+                        <li class="editorial-entry" data-topic="Mathematics &amp; Theory"><a href="https://projecteuler.net/" target="_blank" rel="noopener noreferrer">Project Euler ↗</a></li>
+                    </ul>
+                </div>
+                <div class="directory-group">
+                    <h3>Computing History</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Computing History"><a href="https://computerhistory.org/" target="_blank" rel="noopener noreferrer">Computer History Museum ↗</a></li>
+                        <li class="editorial-entry" data-topic="Computing History"><a href="https://www.cs.utexas.edu/~EWD/" target="_blank" rel="noopener noreferrer">Dijkstra Archive ↗</a></li>
+                        <li class="editorial-entry" data-topic="Computing History"><a href="https://datassette.org/" target="_blank" rel="noopener noreferrer">Datassette ↗</a></li>
+                    </ul>
+                </div>
+                <div class="directory-group">
+                    <h3>Internet &amp; Web</h3>
+                    <ul>
+                        <li class="editorial-entry" data-topic="Internet &amp; Web"><a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">W3C ↗</a></li>
+                        <li class="editorial-entry" data-topic="Internet &amp; Web"><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs ↗</a></li>
+                        <li class="editorial-entry" data-topic="Internet &amp; Web"><a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="editorial-section" aria-labelledby="technical-articles-title">
+            <h2 class="editorial-tab" id="technical-articles-title"><img src="assets/images/icons/cranyon.png" alt="">Selected Articles</h2>
+            <div class="editorial-list">
+                <article class="editorial-entry editorial-reading">
+                    <p class="editorial-topic">Computer Science / Education</p>
+                    <h3><a href="https://www.cs.utexas.edu/~EWD/transcriptions/EWD10xx/EWD1036.html" target="_blank" rel="noopener noreferrer">On the Cruelty of Really Teaching Computing Science ↗</a></h3>
+                    <p>Edsger W. Dijkstra — reflections on teaching computing science.</p>
+                </article>
+                <article class="editorial-entry editorial-reading">
+                    <p class="editorial-topic">Java / JVM</p>
+                    <h3><a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-2.html#jvms-2.4" target="_blank" rel="noopener noreferrer">The Java Virtual Machine Specification — Arrays ↗</a></h3>
+                    <p>Official specification: reference types and arrays.</p>
+                </article>
+                <article class="editorial-entry editorial-reading">
+                    <p class="editorial-topic">Mathematics</p>
+                    <h3><a href="https://www.claymath.org/millennium/riemann-hypothesis/" target="_blank" rel="noopener noreferrer">The Riemann Hypothesis ↗</a></h3>
+                    <p>Clay Mathematics Institute — overview of the open problem.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+
+        <p>BOOK.exe — Tech books, knowledge &amp; etcetera.</p>
+
+        <a href="about.html">About this project</a>
+
+    </footer>
+
+</body>
+</html>

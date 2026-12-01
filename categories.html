@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore technical subjects and categories at BOOK.exe.">
+
+    <title>Categories — BOOK.exe</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="header-brand">
+            <a href="index.html" class="brand-link">
+                <h1>BOOK.exe</h1>
+            </a>
+
+            <p>TECH BOOKS, KNOWLEDGE &amp; ETCETERA.</p>
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="categories.html" aria-current="page">Categories</a></li>
+                <li><a href="articles.html">Articles &amp; Zines</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- SEARCH TOOLBAR -->
+
+    <section class="search-toolbar"
+             aria-label="Library search">
+
+        <form id="book-search-form" role="search">
+
+            <label class="visually-hidden" for="book-search">
+                Search by title, author or subject
+            </label>
+
+            <div class="search-controls">
+
+                <input
+                    type="search"
+                    id="book-search"
+                    name="q"
+                    placeholder="Search books and subjects..."
+                    autocomplete="on"
+                >
+
+                <button type="submit" aria-label="Search books">
+                    →
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <p id="search-status" role="status" aria-live="polite"></p>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="categories-page">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li aria-current="page">Categories</li>
+            </ol>
+        </nav>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="page-introduction"
+                 aria-labelledby="categories-title">
+
+            <p class="section-label">KNOWLEDGE / SUBJECT INDEX</p>
+
+            <h2 id="categories-title">Explore categories</h2>
+
+            <p>
+                Browse different fields of computer science,
+                programming, mathematics and technology.
+            </p>
+
+        </section>
+
+
+        <!-- CATEGORY INDEX -->
+
+        <section class="category-index"
+                 aria-labelledby="category-index-title">
+
+            <h2 id="category-index-title">Subject index</h2>
+
+
+            <!-- COMPUTER SCIENCE -->
+
+            <details class="category-group">
+
+                <summary>Computer Science</summary>
+
+                <ul>
+                    <li>
+                        <a href="library.html?category=algorithms">
+                            Algorithms
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=data-structures">
+                            Data Structures
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=theory">
+                            Theory of Computation
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=complexity">
+                            Computational Complexity
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+
+            <!-- SOFTWARE ENGINEERING -->
+
+            <details class="category-group">
+
+                <summary>Software Engineering</summary>
+
+                <ul>
+                    <li>
+                        <a href="library.html?category=architecture">
+                            Software Architecture
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=design-patterns">
+                            Design Patterns
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=requirements">
+                            Requirements Engineering
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="library.html?category=testing">
+                            Software Testing
+                        </a>
+                    </li>
+                </ul>
+
+            </details>
+
+
+            <!-- PROGRAMMING -->
+
+<details class="category-group">
+
+    <summary>Programming</summary>
+
+    <ul>
+
+        <!-- JAVA -->
+
+        <li>
+            <details class="subcategory-group">
+
+                <summary>Java</summary>
+
+                <ul>
+                    <li><a href="library.html?category=java-fundamentals">Fundamentals</a></li>
+                    <li><a href="library.html?category=java-oop">Object-Oriented Programming</a></li>
+                    <li><a href="library.html?category=java-collections">Collections &amp; Generics</a></li>
+                    <li><a href="library.html?category=java-concurrency">Concurrency &amp; Multithreading</a></li>
+                    <li><a href="library.html?category=jvm">Java Virtual Machine (JVM)</a></li>
+                    <li><a href="library.html?category=spring">Spring Framework</a></li>
+                </ul>
+
+            </details>
+        </li>
+
+
+        <!-- PYTHON -->
+
+        <li>
+            <details class="subcategory-group">
+
+                <summary>Python</summary>
+
+                <ul>
+                    <li><a href="library.html?category=python-fundamentals">Fundamentals</a></li>
+                    <li><a href="library.html?category=python-oop">Object-Oriented Programming</a></li>
+                    <li><a href="library.html?category=python-data-structures">Data Structures</a></li>
+                    <li><a href="library.html?category=python-functional">Functional Programming</a></li>
+                    <li><a href="library.html?category=python-web">Web Development</a></li>
+                </ul>
+
+            </details>
+        </li>
+
+
+        <!-- C -->
+
+        <li>
+            <details class="subcategory-group">
+
+                <summary>C</summary>
+
+                <ul>
+                    <li><a href="library.html?category=c-fundamentals">Fundamentals &amp; Procedural Programming</a></li>
+                    <li><a href="library.html?category=c-memory">Pointers &amp; Memory Management</a></li>
+                    <li><a href="library.html?category=c-data-structures">Data Structures</a></li>
+                    <li><a href="library.html?category=c-systems">Systems Programming</a></li>
+                </ul>
+
+            </details>
+        </li>
+
+
+        <!-- C++ -->
+
+        <li>
+            <details class="subcategory-group">
+
+                <summary>C++</summary>
+
+                <ul>
+                    <li><a href="library.html?category=cpp-fundamentals">Fundamentals</a></li>
+                    <li><a href="library.html?category=cpp-oop">Object-Oriented Programming</a></li>
+                    <li><a href="library.html?category=cpp-templates">Templates &amp; Generic Programming</a></li>
+                    <li><a href="library.html?category=cpp-stl">Standard Template Library (STL)</a></li>
+                    <li><a href="library.html?category=cpp-modern">Modern C++</a></li>
+                    <li><a href="library.html?category=cpp-memory">Memory Management</a></li>
+                </ul>
+
+            </details>
+        </li>
+
+
+        <!-- JAVASCRIPT -->
+
+        <li>
+            <details class="subcategory-group">
+
+                <summary>JavaScript</summary>
+
+                <ul>
+                    <li><a href="library.html?category=js-fundamentals">Fundamentals</a></li>
+                    <li><a href="library.html?category=js-prototypes">Objects &amp; Prototypes</a></li>
+                    <li><a href="library.html?category=js-async">Asynchronous Programming</a></li>
+                    <li><a href="library.html?category=js-dom">DOM &amp; Web APIs</a></li>
+                    <li><a href="library.html?category=js-node">Node.js</a></li>
+                </ul>
+
+            </details>
+        </li>
+
+    </ul>
+
+</details>
+            <!-- DATABASES -->
+
+            <details class="category-group">
+
+                <summary>Databases</summary>
+
+                <ul>
+                    <li><a href="library.html?category=sql">SQL</a></li>
+                    <li><a href="library.html?category=data-modeling">Data Modeling</a></li>
+                    <li><a href="library.html?category=relational-databases">Relational Databases</a></li>
+                    <li><a href="library.html?category=nosql">NoSQL</a></li>
+                </ul>
+
+            </details>
+
+
+            <!-- NETWORKS -->
+
+            <details class="category-group">
+
+                <summary>Networks</summary>
+
+                <ul>
+                    <li><a href="library.html?category=tcp-ip">TCP/IP</a></li>
+                    <li><a href="library.html?category=protocols">Network Protocols</a></li>
+                    <li><a href="library.html?category=distributed-systems">Distributed Systems</a></li>
+                </ul>
+
+            </details>
+
+
+            <!-- SECURITY -->
+
+            <details class="category-group">
+
+                <summary>Security</summary>
+
+                <ul>
+                    <li><a href="library.html?category=cryptography">Cryptography</a></li>
+                    <li><a href="library.html?category=application-security">Application Security</a></li>
+                    <li><a href="library.html?category=network-security">Network Security</a></li>
+                </ul>
+
+            </details>
+
+
+            <!-- MATHEMATICS -->
+
+            <details class="category-group">
+
+                <summary>Mathematics</summary>
+
+                <ul>
+                    <li><a href="library.html?category=discrete-mathematics">Discrete Mathematics</a></li>
+                    <li><a href="library.html?category=logic">Mathematical Logic</a></li>
+                    <li><a href="library.html?category=linear-algebra">Linear Algebra</a></li>
+                    <li><a href="library.html?category=statistics">Statistics</a></li>
+                </ul>
+
+            </details>
+
+
+            <!-- SYSTEMS -->
+
+            <details class="category-group">
+
+                <summary>Systems</summary>
+
+                <ul>
+                    <li><a href="library.html?category=operating-systems">Operating Systems</a></li>
+                    <li><a href="library.html?category=compilers">Compilers</a></li>
+                    <li><a href="library.html?category=computer-architecture">Computer Architecture</a></li>
+                </ul>
+
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>BOOK.exe — Tech books, knowledge &amp; etcetera.</p>
+
+        <a href="about.html">About this project</a>
+
+    </footer>
+
+</body>
+</html>

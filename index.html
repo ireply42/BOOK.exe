@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BOOK.exe — A digital library for computer science, programming and technology.">
+    <title>BOOK.exe — Digital Library</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header site-header--featured">
+        <div class="header-brand">
+            <h1>BOOK.exe</h1>
+            <p>TECH BOOKS, KNOWLEDGE, ETCETERA.</p>
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="articles.html">Articles &amp; Zines</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <!-- O livro fica dentro do cabeçalho para se sobrepor à moldura. -->
+<section class="featured-book" aria-labelledby="featured-book-title">
+
+    <div class="featured-book-cover">
+
+        <p class="featured-label">
+            THE CLASSIC WORK<br>
+            NEWLY UPDATED AND REVISED
+        </p>
+
+        <h2 id="featured-book-title">
+            The Art of Computer Programming
+        </h2>
+
+        <p class="featured-edition">
+            VOLUME I<br>
+            Fundamental Algorithms<br>
+            Third Edition
+        </p>
+
+        <p class="featured-author">
+            DONALD E. KNUTH
+        </p>
+
+    </div>
+
+        <div class="featured-book-actions">
+
+    <a href="book.html?catalog=vol1knuth">
+        Explore featured book →
+    </a>
+
+    <a class="featured-collection-link"
+       href="library.html?collection=taocp">
+        &amp; others →
+        <img
+    src="assets/images/mouse-click.gif"
+    class="click-animation"
+    alt=""
+    aria-hidden="true"
+>
+    </a>
+
+    </div>
+
+</section>
+    </header>
+
+    <main class="home-layout">
+        <div class="main-column">
+            <section class="search-section" aria-labelledby="search-title">
+                <h2 id="search-title">Search the collection</h2>
+
+                <form id="book-search-form" role="search">
+                    <label class="visually-hidden" for="book-search">
+                        Search by title, author or subject
+                    </label>
+
+                    <div class="search-controls">
+                        <input
+                            type="search"
+                            id="book-search"
+                            name="q"
+                            placeholder="Search by title, author or subject..."
+                            autocomplete="on"
+                            required
+                        >
+                        <button type="submit" aria-label="Search">→</button>
+                    </div>
+                </form>
+
+                <p id="search-status" role="status" aria-live="polite"></p>
+            </section>
+
+            <section class="categories-section" aria-labelledby="categories-title">
+                <h2 class="section-tab" id="subjects-title">
+    <img
+        src="assets/images/icons/window.png"
+        class="section-icon"
+        alt=""
+    >
+    Browse subjects
+</h2>
+
+                <nav aria-label="Book categories">
+                    <ul class="category-list">
+                        <li>
+                            <a href="categories.html?category=computer-science">
+                                <span class="category-symbol" aria-hidden="true">∑</span>
+                                <span class="category-copy">
+                                    <strong>Computer Science</strong>
+                                    <small>Theory / Comp. Complexity / Algorithm Analysis...</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="categories.html?category=programming">
+                                <span class="category-symbol" aria-hidden="true">∅</span>
+                                <span class="category-copy">
+                                    <strong>Programming</strong>
+                                    <small>Java / Python / C / ...</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="categories.html?category=databases">
+                                <span class="category-symbol" aria-hidden="true">⋈</span>
+                                <span class="category-copy">
+                                    <strong>Data Base</strong>
+                                    <small>Logic / Discrete math...</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="categories.html?category=mathematics">
+                                <span class="category-symbol" aria-hidden="true">∫</span>
+                                <span class="category-copy">
+                                    <strong>Maths</strong>
+                                    <small>Logic / Discrete math...</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="categories.html?category=networks">
+                                <span class="category-symbol" aria-hidden="true">λ</span>
+                                <span class="category-copy">
+                                    <strong>Networks</strong>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="categories.html?category=security">
+                                <span class="category-symbol" aria-hidden="true">⊕</span>
+                                <span class="category-copy">
+                                    <strong>CyberSec</strong>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <a class="view-all-link categories-view-all" href="categories.html">
+                    Explore all →
+                </a>
+            </section>
+
+<!-- desativada, para o resultado das pesquisas não aparecerem na homepage
+              <section class="search-results-section" aria-labelledby="results-title" hidden>
+                <h2 id="results-title">Search results</h2>
+                <div id="search-results"></div>
+            </section>-->
+
+            <section class="recent-books-section" aria-labelledby="recent-books-title">
+                <h2 class="section-tab" id="recent-books-title">
+    <img
+        src="assets/images/icons/book.png"
+        class="section-icon"
+        alt=""
+    >
+    Selected books
+</h2>
+
+                <div id="book-results">
+                    <article class="book-card">
+                        <figure class="book-cover">
+                            <div class="cover-placeholder" aria-hidden="true">COVER</div>
+                        </figure>
+
+                        <div class="book-information">
+                            <h3>
+                                <a href="book.html?title=Structure%20and%20Interpretation%20of%20Computer%20Programs">
+                                    Structure and Interpretation of Computer Programs
+                                </a>
+                            </h3>
+                            <p class="book-author">Gerald Jay Sussman and Harold Abelson</p>
+                            <p class="book-subject">Computational Models / Abstraction / Modularity</p>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <figure class="book-cover">
+                            <div class="cover-placeholder" aria-hidden="true">COVER</div>
+                        </figure>
+
+                        <div class="book-information">
+                            <h3>
+                                <a href="book.html?title=Computer%20Systems%20A%20Programmer%27s%20Perspective">
+                                    Computer Systems: A Programmer's Perspective
+                                </a>
+                            </h3>
+                            <p class="book-author">Randal E. Bryant and David R. O'Hallaron</p>
+                            <p class="book-subject">Computer Systems / Architecture</p>
+                        </div>
+                    </article>
+                </div>
+
+                <a class="view-all-link" href="library.html">View all books →</a>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+
+    <!-- MAGAZINE SECTIONS -->
+
+    <section class="sidebar-section" aria-labelledby="magazine-title">
+
+        <h2 class="sidebar-tab" id="magazine-title">
+            <img
+                src="assets/images/icons/papers.png"
+                class="section-icon"
+                alt=""
+            >
+            Magazine sections
+        </h2>
+
+        <a href="articles.html?type=magazines" class="sidebar-image-link">
+            <figure class="sidebar-images">
+                <img
+                    src="assets/images/magazinepic.png"
+                    alt="Revistas e publicações sobre tecnologia"
+                    loading="lazy"
+                >
+            </figure>
+        </a>
+
+    </section>
+
+
+    <!-- SITE ARTICLES -->
+
+    <section class="sidebar-section" aria-labelledby="articles-title">
+
+        <h2 class="sidebar-tab" id="articles-title">
+            <img
+                src="assets/images/icons/cranyon.png"
+                class="section-icon"
+                alt=""
+            >
+            Site articles
+        </h2>
+
+        <a href="articles.html?type=articles" class="sidebar-image-link">
+            <figure class="sidebar-images">
+                <img
+                    src="assets/images/sitepng.png"
+                    alt="Artigos e conteúdos técnicos"
+                    loading="lazy"
+                >
+            </figure>
+        </a>
+
+    </section>
+
+
+    <!-- WEEKLY READING -->
+
+    <section class="weekly-reading" aria-labelledby="weekly-reading-title">
+
+        <h2 id="weekly-reading-title">
+            Weekly reading recs:
+        </h2>
+
+        <ul>
+            <li>
+            <a
+            href="https://locodigital.com.br/tecnologia/mosaic-1-0-33-anos-browser-inventou-web-visual/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+            Mosaic 1.0: 33 anos do browser que inventou a web visual
+            </a>
+            </li>
+
+            <li>
+            <a
+            href="https://blogs.oracle.com/javamagazine/java-array-objects/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+            Inside the JVM: Arrays and how they differ from other objects
+            </a>
+            </li>
+
+            <li>
+            <a
+            href="https://akitaonrails.com/2026/11/25/entendendo-a-suposta-prova-da-hipotese-de-riemann/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+            Entendendo a suposta prova da hipótese de Riemann
+            </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>BOOK.exe — Tech books, knowledge &amp; etcetera.</p>
+        <p><a href="about.html">About this project</a></p>
+    </footer>
+
+<!-- WINDOWS ASSISTANT -->
+
+<aside class="windows-assistant">
+
+    <div class="assistant-balloon" id="assistant-balloon">
+
+        <button
+            class="assistant-close"
+            id="assistant-close"
+            type="button"
+            aria-label="Close message">
+            ×
+        </button>
+
+        <strong>Under construction!</strong>
+
+        <p>
+            BOOK.exe is constantly being updated
+            and improved.
+        </p>
+
+        <p>
+            New books, articles and features
+            are on their way!
+        </p>
+
+        <p>Stay tuned!</p>
+
+    </div>
+
+    <button
+        class="assistant-character"
+        id="assistant-character"
+        type="button"
+        aria-label="Toggle assistant message"
+        aria-controls="assistant-balloon"
+        aria-expanded="true">
+
+        <img
+            src="assets/images/clippylooking.gif"
+            alt="Virtual assistant">
+
+    </button>
+
+</aside>
+
+</body>
+</html>

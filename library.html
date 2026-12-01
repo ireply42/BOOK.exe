@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore the BOOK.exe technical book library.">
+
+    <title>Library — BOOK.exe</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="header-brand">
+            <a href="index.html" class="brand-link">
+                <h1>BOOK.exe</h1>
+            </a>
+
+            <p>TECH BOOKS, KNOWLEDGE &amp; ETCETERA.</p>
+        </div>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="library.html" aria-current="page">Library</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="articles.html">Articles &amp; Zines</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- SEARCH TOOLBAR -->
+
+    <section class="search-toolbar"
+             aria-label="Library search and filters">
+
+        <form id="book-search-form" role="search">
+
+            <label class="visually-hidden" for="book-search">
+                Search by title, author or subject
+            </label>
+
+            <div class="search-controls">
+
+                <input
+                    type="search"
+                    id="book-search"
+                    name="q"
+                    placeholder="Search the library..."
+                    autocomplete="on"
+                >
+
+                <button type="submit" aria-label="Search books">
+                    →
+                </button>
+
+            </div>
+
+        </form>
+
+        <div class="book-filters">
+
+            <label class="availability-filter">
+                <input type="checkbox" id="only-available">
+                Only available to read
+            </label>
+
+            <details class="filter-dropdown">
+
+                <summary>Filters</summary>
+
+                <div class="filter-options">
+
+                    <label for="filter-subject">Subject</label>
+
+                    <select id="filter-subject">
+                        <option value="">All subjects</option>
+                        <option value="computer-science">Computer Science</option>
+                        <option value="programming">Programming</option>
+                        <option value="software-engineering">Software Engineering</option>
+                        <option value="databases">Databases</option>
+                        <option value="mathematics">Mathematics</option>
+                    </select>
+
+                    <label for="filter-period">
+    Publication period
+</label>
+
+<select id="filter-period">
+
+    <option value="">All years</option>
+
+    <option value="5">Last 5 years</option>
+
+    <option value="10">Last 10 years</option>
+
+    <option value="20">Last 20 years</option>
+
+</select>
+
+                    <label for="sort-books">Sort by</label>
+
+                    <select id="sort-books">
+
+    <option value="relevance">Relevance</option>
+    <option value="rating">Top rated</option>
+    <option value="new">Most recent</option>
+    <option value="readinglog">Most popular</option>
+    <option value="want_to_read">Most wanted</option>
+    <option value="editions">Most editions</option>
+    <option value="title">Title (A–Z)</option>
+
+                </select>
+
+                </div>
+
+            </details>
+
+        </div>
+
+  
+    <p id="search-status" role="status" aria-live="polite"></p>
+
+    </section>
+
+    
+    <!-- MAIN CONTENT -->
+
+    <main class="library-page">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li aria-current="page">Library</li>
+            </ol>
+        </nav>
+
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-introduction"
+                 aria-labelledby="library-title">
+
+            <p class="section-label">BOOK CATALOG / ARCHIVE</p>
+
+            <h2 id="library-title">The Library</h2>
+
+            <p>
+                Explore books about computer science, programming,
+                software engineering, mathematics and technology.
+            </p>
+
+        </section>
+
+
+        <!-- CATALOG -->
+
+        <section class="library-catalog"
+                 aria-labelledby="catalog-title">
+
+            <div class="section-heading">
+
+                <h2 id="catalog-title">All books</h2>
+
+                <p id="books-count">
+                    Explore the available collection.
+                </p>
+
+            </div>
+
+
+            <!-- BOOK RESULTS -->
+
+            <div id="library-results" class="book-grid">
+
+                <!--
+                    Os resultados da Open Library serão inseridos aqui
+                    pelo JavaScript.
+                -->
+
+                <p class="empty-state">
+                    Search for a book to explore the catalog.
+                </p>
+
+            </div>
+
+
+            <p id="library-error" role="alert"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>BOOK.exe — Tech books, knowledge &amp; etcetera.</p>
+
+        <a href="about.html">About this project</a>
+
+    </footer>
+
+</body>
+</html>

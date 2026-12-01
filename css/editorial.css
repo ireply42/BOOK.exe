@@ -1,0 +1,146 @@
+/* BOOK.exe — Editorial directory */
+.editorial-page [hidden], .editorial-search [hidden] {
+    display: none !important;
+}
+.editorial-search #content-search-status {
+    margin: 10px 0 0;
+    color: #315f82;
+    font-size: 13px;
+}
+.editorial-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 40px;
+}
+.editorial-nav a {
+    padding: 8px 14px;
+    background: #fffdf4;
+    color: #315f82;
+    border-radius: 6px;
+}
+.editorial-section {
+    margin: 0 0 40px;
+}
+.editorial-page .editorial-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 6px 16px 6px 8px;
+    margin: 0 0 20px;
+    border-radius: 6px;
+    background: #fffdf4;
+    font-size: 23px;
+    scroll-margin-top: 20px;
+}
+.editorial-tab img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    flex-shrink: 0;
+}
+.editorial-list {
+    display: grid;
+    gap: 0;
+}
+.editorial-page .editorial-card {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 20px;
+    padding: 18px 0;
+    background: transparent;
+    border-radius: 0;
+    border-bottom: 1px solid rgba(255,255,255,.8);
+}
+.editorial-cover {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 3 / 4;
+    margin: 0;
+    background: #fffdf4;
+    border: 1px solid #91a5c3;
+    text-align: center;
+    color: #315f82;
+    overflow: hidden;
+}
+.editorial-cover span {
+    padding: 8px;
+    overflow-wrap: anywhere;
+}
+.editorial-page .editorial-cover img {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+}
+.editorial-copy {
+    display: grid;
+    align-content: start;
+    gap: 9px;
+    min-width: 0;
+}
+.editorial-page h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+}
+.editorial-page .editorial-copy p,
+.editorial-reading p {
+    margin: 0;
+    color: #202631;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.editorial-page .editorial-topic,
+.editorial-copy small {
+    color: #315f82;
+    font-size: 12px;
+}
+.editorial-page a {
+    text-underline-offset: 2px;
+}
+.editorial-archives,
+.editorial-directory {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+.editorial-page .editorial-archives .editorial-card,
+.directory-group,
+.editorial-reading {
+    padding: 16px;
+    background: rgba(255,253,244,.85);
+    border-radius: 6px;
+    border: 0;
+}
+.editorial-page .editorial-archives .editorial-card {
+    grid-template-columns: 1fr;
+}
+.editorial-archives .editorial-cover {
+    aspect-ratio: 16 / 9;
+}
+.directory-group ul {
+    margin: 12px 0 0;
+    padding-left: 20px;
+    line-height: 1.9;
+}
+.editorial-reading {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+@media (max-width: 650px) {
+    .editorial-archives,
+    .editorial-directory {
+        grid-template-columns: 1fr;
+    }
+    .editorial-page .editorial-card {
+        grid-template-columns: 80px minmax(0, 1fr);
+        gap: 12px;
+    }
+    .editorial-page .editorial-tab {
+        font-size: 19px;
+    }
+}
