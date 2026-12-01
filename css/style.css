@@ -24,6 +24,17 @@ html {
 }
 
 body {
+    display: flow-root;
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: var(--font-main);
+    background-color: #83c4f4;
+    background-image: url("../assets/images/backgroundjm1.png");
+    background-position: center top;
+    background-size: 100% auto;
+    background-attachment: scroll;
+    background-repeat: no-repeat;
     margin: 0;
     min-height: 100vh;
     color: var(--ink);
@@ -1439,10 +1450,10 @@ body > [role="status"]:empty {
 
 @media (min-width: 851px) {
 
-    .site-header--featured {
-        border-color: transparent;
-        --frame-offset: 9%;
-    }
+.site-header--featured {
+    border: 12px solid transparent;
+    --frame-offset: 9%;
+}
 
     .site-header--featured::before {
         content: "";
@@ -1742,12 +1753,3 @@ body > [role="status"]:empty {
     flex-shrink: 0;
 }
 
-html,
-body {
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    background-color: #2599e8;
-}
