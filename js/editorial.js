@@ -40,7 +40,8 @@ document.querySelectorAll('[data-cover]').forEach(cover => {
 
 // Existing home links point to these sections.
 const type = new URLSearchParams(location.search).get('type');
-const destination = { magazines: 'magazines-title', articles: 'technical-articles-title' }[type];
+const destinations = { magazines: 'magazines-title', articles: 'technical-articles-title' };
+const destination = Object.hasOwn(destinations, type) ? destinations[type] : null;
 if (destination && !location.hash) {
     document.getElementById(destination)?.scrollIntoView();
 }

@@ -202,4 +202,4 @@ export const SUBJECTS = {
     'computer-architecture': { label: 'Computer Architecture', query: 'subject:"computer architecture"' }
 };
 
-export const getSubject = (slug) => SUBJECTS[slug] ?? null;
+export const getSubject = (slug) => Object.hasOwn(SUBJECTS, slug) ? SUBJECTS[slug] : null;
