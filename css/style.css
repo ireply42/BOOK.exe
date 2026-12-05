@@ -1916,3 +1916,17 @@ body > [role="status"]:empty {
 .internet-gold .section-tab {
     margin-bottom: 7px;
 }
+
+/* CATEGORIES ASSISTANT */
+
+.categories-assistant {
+    animation:
+        assistantEnter 0.8s ease-out 0.6s both,
+        libraryAssistantFade 1.5s ease-in-out 20s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .categories-assistant {
+        animation: libraryAssistantFade 0s linear 20s forwards;
+    }
+}
