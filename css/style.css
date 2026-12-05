@@ -1930,3 +1930,86 @@ body > [role="status"]:empty {
         animation: libraryAssistantFade 0s linear 20s forwards;
     }
 }
+
+/* SPLASH SCREEN */
+
+#preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(237, 241, 246, 0.94);
+    backdrop-filter: blur(3px);
+
+    transition: opacity 0.6s ease,
+                visibility 0.6s ease;
+}
+
+.preloader-content {
+    text-align: center;
+}
+
+.preloader-logo {
+    width: 200px;
+    height: auto;
+}
+
+.preloader-content p {
+    font-family: Tahoma, sans-serif;
+    font-size: 12px;
+    color: #777b83;
+    margin: 15px 0;
+}
+
+.loading-bar {
+    width: 150px;
+    height: 14px;
+    padding: 2px;
+    border: 1px solid #77899b;
+    margin: auto;
+}
+
+.loading-progress {
+    height: 100%;
+    width: 100%;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #456fa5 0px,
+        #456fa5 9px,
+        transparent 9px,
+        transparent 12px
+    );
+
+    animation: loading 0.8s ease-out;
+}
+
+@keyframes loading {
+    from { width: 0; }
+    to   { width: 100%; }
+}
+
+#preloader.loaded {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #preloader {
+        transition: opacity 0.6s ease,
+            visibility 0.6s ease;
+    }
+
+    .loading-progress {
+        animation: none;
+    }
+}
+
+.skip-preloader #preloader {
+    display: none;
+}

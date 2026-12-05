@@ -7,9 +7,42 @@
     <title>BOOK.exe — Digital Library</title>
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="js/main.js"></script>
+    <noscript>
+    <style>
+        #preloader {
+            display: none;
+        }
+    </style>
+</noscript>
+<script>
+    if (sessionStorage.getItem("bookInitialized")) {
+        document.documentElement.classList.add("skip-preloader");
+    }
+</script>
 </head>
 
 <body>
+
+<!-- SPLASH SCREEN -->
+
+<div id="preloader" aria-hidden="true">
+
+    <div class="preloader-content">
+
+        <img src="assets/images/discando.gif"
+             alt="BOOK.exe"
+             class="preloader-logo">
+
+        <p>Loading library...</p>
+
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+
+    </div>
+
+</div>
+
     <header class="site-header site-header--featured">
         <div class="header-brand">
             <h1>BOOK.exe</h1>
@@ -445,6 +478,8 @@
     </button>
 
 </aside>
+
+<script src="js/preloader.js"></script>
 
 </body>
 </html>
