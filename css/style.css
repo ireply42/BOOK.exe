@@ -12,7 +12,7 @@
     --panel: rgba(255, 255, 255, 0.43);
     --panel-strong: rgba(255, 255, 255, 0.88);
     --border-soft: rgba(255, 255, 255, 0.75);
-    --font-main: Georgia, "Times New Roman", serif;
+    --font-main: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
 }
 
 * {
@@ -570,7 +570,7 @@ textarea {
     width: min(82%, 1120px);
     margin: 40px auto 25px;
     padding: 18px;
-    color: #fff;
+    color: #61afe0;
     border-top: 1px solid rgba(255, 255, 255, 0.65);
     text-align: center;
     font-size: 12px;
@@ -581,7 +581,7 @@ textarea {
 }
 
 .site-footer a {
-    color: #fff;
+    color: #61afe0;
 }
 
 /* 11. ESTILOS COMPARTILHADOS DAS PÁGINAS INTERNAS */
@@ -1753,3 +1753,166 @@ body > [role="status"]:empty {
     flex-shrink: 0;
 }
 
+/* ========================================
+   WINDOWS ASSISTANTS — ANIMATIONS
+   ======================================== */
+
+/* Animação de entrada para ambos */
+.windows-assistant {
+    animation: assistantEnter 0.8s ease-out 0.6s both;
+}
+
+/* Entrada e saída do assistente da Library */
+.library-assistant {
+    animation:
+        assistantEnter 0.8s ease-out 0.6s both,
+        libraryAssistantFade 1.5s ease-in-out 15s forwards;
+}
+
+/* Surgimento gradual */
+@keyframes assistantEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Desaparecimento gradual */
+@keyframes libraryAssistantFade {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(15px);
+        visibility: hidden;
+    }
+}
+
+/* Acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+    .windows-assistant {
+        animation: none;
+    }
+
+    .library-assistant {
+        animation: libraryAssistantFade 0s linear 15s forwards;
+    }
+}
+
+.page-description {
+    max-width: none;
+    width: 100%;
+    white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+    .page-description {
+        white-space: normal;
+    }
+}
+
+/* INTERNET GOLD */
+
+.gold-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.gold-image {
+    width: 190px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.gold-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.gold-information p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.gold-information h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.gold-information small {
+    color: #536574;
+}
+
+.gold-information .view-all-link {
+    margin-right: 12px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    .gold-image {
+        width: 85px;
+    }
+
+    .gold-item {
+        gap: 12px;
+        padding: 10px;
+    }
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ffffffae;
+  color: #315f82;
+  text-decoration: none;
+  border-radius: 6px;
+  font-family: palatino;
+}
+
+
+.internet-gold {
+    min-height: 0;
+    height: auto;
+    padding-bottom: 25px;
+}
+
+.internet-gold .gold-item {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.internet-gold .gold-description {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.internet-gold .gold-description {
+    color: var(--muted);
+    margin-top: 4px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.gold-item {
+    margin-top: 7px;
+}
+
+.internet-gold .section-tab {
+    margin-bottom: 7px;
+}
